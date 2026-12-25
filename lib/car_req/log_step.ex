@@ -7,7 +7,7 @@ defmodule CarReq.LogStep do
   Logging can be skipped by passing the atom: `:none` in the `:log_function` option.
 
   You can configure a custom log function to handle the specific loggable cases by implementing a
-  1-arity function that receives a `{request, response}` tuple, emits any log messages you deisre,
+  1-arity function that receives a `{request, response}` tuple, emits any log messages you desire,
   and returns the same `{request, response}` tuple.
 
   ### Example
