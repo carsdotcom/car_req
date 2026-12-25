@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Documentation
+
+- Fixed a typo in the custom log function section of the `CarReq.LogStep` docs.
+
 ## [0.6.0](https://github.com/carsdotcom/car_req/compare/0.5.0...0.6.0) - 2026-10-14
 
 ### Added
